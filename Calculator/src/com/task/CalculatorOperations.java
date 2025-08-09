@@ -1,5 +1,7 @@
 package com.task;
 
+import java.util.Scanner;
+
 public class CalculatorOperations {
 
 	public static double add(double a, double b) {
